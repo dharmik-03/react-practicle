@@ -1,10 +1,11 @@
 import React from 'react'
 
+const TodoTable = ({ todo, Delete, editTodo }) => {
 
-const TodoTable = ({ todo }) => {
+
+
+
     return (
-
-
         <>
 
             <table border={3}>
@@ -17,19 +18,14 @@ const TodoTable = ({ todo }) => {
                     </tr>
                 </thead>
                 <tbody>
-
                     {todo.map((p, index) => {
                         return (
                             <tr key={p.id}>
                                 <td>{index + 1}</td>
                                 <td>{p.task}</td>
                                 <td>{p.description}</td>
-                                <td>
-                                    <button>Edit</button>
-                                </td>
-                                <td>
-                                    <button>Delete</button>
-                                </td>
+                                <td><button onClick={() => editTodo(index)}>Edit</button></td>
+                                <td><button onClick={() => Delete(index)}>Delete</button></td>
                             </tr>
                         )
                     })}

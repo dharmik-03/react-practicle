@@ -43,7 +43,7 @@ const App = () => {
 
     <>
 
-      <AddToDo  AddTask={AddTask}/>
+      <AddToDo AddTask={AddTask} />
       <br /><br />
       <TodoTable todo={todo} />
     </>
